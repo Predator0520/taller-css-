@@ -1,0 +1,220 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modulo de Cuentas por Cobrar</title>
+
+    <!-- CONEXION CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <img src="data:image/png;base64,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"
+        class="logo">
+
+        <h1>Módulo de Cuentas por Cobrar</h1>
+        <p>Sistema de gestión administrativa</p>
+    </header>
+
+    <!-- MENU -->
+    <nav>
+        <ul>
+            <li><a href="#">Inicio</a></li>
+            <li><a href="#">Clientes</a></li>
+            <li><a href="#">Facturas</a></li>
+            <li><a href="#">Pagos</a></li>
+            <li><a href="#">Reportes</a></li>
+        </ul>
+    </nav>
+
+    <!-- MAIN -->
+    <main>
+        <section class="contenedor">
+
+            <h2>Registro de Clientes</h2>
+
+            <!-- FORMULARIO -->
+            <div class="grupo">
+                <label for="ruc">RUC</label>
+                <input type="text" id="ruc" placeholder="Ingrese el RUC">
+            </div>
+
+            <div class="grupo">
+                <label for="nombre">Nombre</label>
+                <input type="text" id="nombre" placeholder="Ingrese el nombre">
+            </div>
+
+            <div class="grupo">
+                <label for="direccion">Dirección</label>
+                <input type="text" id="direccion" placeholder="Ingrese la dirección">
+            </div>
+
+            <!-- BOTONES -->
+            <div class="botones">
+                <button class="insertar" onclick="insertar()">Insertar</button>
+                <button class="eliminar" onclick="eliminar()">Eliminar</button>
+                <button class="modificar" onclick="modificar()">Modificar</button>
+                <button class="buscar" onclick="buscar()">Buscar</button>
+            </div>
+
+            <!-- TABLA -->
+            <table id="tabla">
+                <thead>
+                    <tr>
+                        <th>RUC</th>
+                        <th>Nombre</th>
+                        <th>Dirección</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr onclick="seleccionar(this)">
+                        <td>1123</td>
+                        <td>Juan Pérez</td>
+                        <td>Quito</td>
+                    </tr>
+
+                    <tr onclick="seleccionar(this)">
+                        <td>2434</td>
+                        <td>Pedro López</td>
+                        <td>Guayaquil</td>
+                    </tr>
+
+                    <tr onclick="seleccionar(this)">
+                        <td>1122</td>
+                        <td>Carlos Ruiz</td>
+                        <td>Cuenca</td>
+                    </tr>
+                </tbody>
+            </table>
+
+        </section>
+    </main>
+
+    <!-- MODAL -->
+    <div class="modal" id="modal">
+        <div class="modal-contenido">
+            <h3 id="tituloModal">Mensaje</h3>
+            <p id="mensajeModal"></p>
+            <button class="cerrar" onclick="cerrarModal()">Cerrar</button>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+        <p><strong>Nombre:</strong> Eduardo Mejía</p>
+        <p><strong>Materia:</strong> Interfaces Multimedia</p>
+        <p><strong>Taller 2:</strong> CSS</p>
+    </footer>
+
+<script>
+let filaSeleccionada = null;
+
+function mostrarModal(titulo, mensaje) {
+    document.getElementById("tituloModal").innerText = titulo;
+    document.getElementById("mensajeModal").innerText = mensaje;
+    document.getElementById("modal").style.display = "flex";
+}
+
+function cerrarModal() {
+    document.getElementById("modal").style.display = "none";
+}
+
+function limpiar() {
+    document.getElementById("ruc").value = "";
+    document.getElementById("nombre").value = "";
+    document.getElementById("direccion").value = "";
+}
+
+function seleccionar(fila) {
+    let filas = document.querySelectorAll("#tabla tbody tr");
+    filas.forEach(f => f.classList.remove("seleccionada"));
+
+    fila.classList.add("seleccionada");
+    filaSeleccionada = fila;
+
+    document.getElementById("ruc").value = fila.cells[0].innerText;
+    document.getElementById("nombre").value = fila.cells[1].innerText;
+    document.getElementById("direccion").value = fila.cells[2].innerText;
+}
+
+function insertar() {
+    let ruc = document.getElementById("ruc").value;
+    let nombre = document.getElementById("nombre").value;
+    let direccion = document.getElementById("direccion").value;
+
+    if (!ruc || !nombre || !direccion) {
+        mostrarModal("Error", "Complete todos los campos");
+        return;
+    }
+
+    let tabla = document.querySelector("#tabla tbody");
+    let nuevaFila = tabla.insertRow();
+
+    nuevaFila.innerHTML = `
+        <td>${ruc}</td>
+        <td>${nombre}</td>
+        <td>${direccion}</td>
+    `;
+
+    nuevaFila.onclick = function () {
+        seleccionar(nuevaFila);
+    };
+
+    limpiar();
+    mostrarModal("Insertar", "Dato insertado correctamente");
+}
+
+function modificar() {
+    if (!filaSeleccionada) {
+        mostrarModal("Error", "Seleccione una fila");
+        return;
+    }
+
+    filaSeleccionada.cells[0].innerText = document.getElementById("ruc").value;
+    filaSeleccionada.cells[1].innerText = document.getElementById("nombre").value;
+    filaSeleccionada.cells[2].innerText = document.getElementById("direccion").value;
+
+    mostrarModal("Modificar", "Dato modificado correctamente");
+}
+
+function eliminar() {
+    if (!filaSeleccionada) {
+        mostrarModal("Error", "Seleccione una fila");
+        return;
+    }
+
+    filaSeleccionada.remove();
+    filaSeleccionada = null;
+    limpiar();
+
+    mostrarModal("Eliminar", "Dato eliminado correctamente");
+}
+
+function buscar() {
+    let rucBuscado = document.getElementById("ruc").value;
+    let encontrado = false;
+
+    let filas = document.querySelectorAll("#tabla tbody tr");
+
+    filas.forEach(fila => {
+        if (fila.cells[0].innerText === rucBuscado) {
+            seleccionar(fila);
+            encontrado = true;
+        }
+    });
+
+    if (encontrado) {
+        mostrarModal("Buscar", "Registro encontrado");
+    } else {
+        mostrarModal("Buscar", "Registro no encontrado");
+    }
+}
+</script>
+
+</body>
+</html>
